@@ -287,7 +287,6 @@ else ifeq ($(platform), sf2000)
     CFLAGS+=-G0 -mno-abicalls -fno-pic
 #	-ffreestanding
     CFLAGS+=-DSF2000
-    LOAD_FROM_MEMORY = 0
     STATIC_LINKING = 1
 	
 # MIYOO
